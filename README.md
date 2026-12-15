@@ -1,16 +1,17 @@
-## Hi there 👋
+# Hassan Zafar
 
-<!--
-**ForgedQuant/ForgedQuant** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+**Quantitative finance and systematic investing**
 
-Here are some ideas to get you started:
+I build reproducible, research-driven tools for quantitative portfolio construction, market analysis, and systematic trading.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Featured Project
+
+- [Market Inefficiencies and Fragility Analyser](https://github.com/ForgedQuant/Market-Inefficencies-Fragility-Analyser) — C++ analysis of market inefficiencies and fragility
+
+## Interests
+
+- Quantitative finance
+- Portfolio optimization
+- Factor investing
+- Systematic trading
+- Shariah-compliant investing
