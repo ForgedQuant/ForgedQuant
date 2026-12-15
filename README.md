@@ -24,6 +24,12 @@ I am an undergraduate student building practical quantitative models and researc
 
 **Development stack:** FastAPI, REST APIs, CMake, Git, GitHub, and Jupyter Notebook
 
+## Language Usage Across Public Repositories
+
+Automatically updated breakdown of the languages used across my public repositories:
+
+[![Repository language percentages](https://github-readme-stats.vercel.app/api/top-langs/?username=ForgedQuant&layout=compact&langs_count=10&hide_title=true&hide_border=true)](https://github.com/ForgedQuant?tab=repositories)
+
 ## Quantitative Subjects
 
 - Probability and statistics
