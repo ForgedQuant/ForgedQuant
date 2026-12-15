@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="300" viewBox="0 0 1200 300">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#081326"/>
+      <stop offset="0.55" stop-color="#10284d"/>
+      <stop offset="1" stop-color="#07111f"/>
+    </linearGradient>
+    <linearGradient id="line" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#38bdf8"/>
+      <stop offset="1" stop-color="#22c55e"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="300" rx="18" fill="url(#bg)"/>
+  <g opacity="0.11" stroke="#93c5fd" stroke-width="1">
+    <path d="M0 50H1200M0 100H1200M0 150H1200M0 200H1200M0 250H1200"/>
+    <path d="M100 0V300M200 0V300M300 0V300M400 0V300M500 0V300M600 0V300M700 0V300M800 0V300M900 0V300M1000 0V300M1100 0V300"/>
+  </g>
+  <circle cx="1010" cy="155" r="118" fill="#1d4ed8" opacity="0.12"/>
+  <path d="M760 218 C820 195 830 228 876 193 S950 205 990 155 S1070 166 1120 90" fill="none" stroke="url(#line)" stroke-width="7" stroke-linecap="round"/>
+  <g fill="#22c55e">
+    <circle cx="876" cy="193" r="7"/><circle cx="990" cy="155" r="7"/><circle cx="1120" cy="90" r="7"/>
+  </g>
+  <text x="70" y="125" fill="#e2e8f0" font-family="Arial,Helvetica,sans-serif" font-size="54" font-weight="700">HASSAN ZAFAR</text>
+  <text x="72" y="172" fill="#38bdf8" font-family="Arial,Helvetica,sans-serif" font-size="28">QUANTITATIVE FINANCE  •  SYSTEMATIC INVESTING</text>
+  <text x="72" y="212" fill="#94a3b8" font-family="Arial,Helvetica,sans-serif" font-size="22">Python  /  C++  /  Machine Learning  /  Portfolio Optimization</text>
+</svg>
